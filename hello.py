@@ -1,0 +1,1 @@
+print("Hello! My AI learning journey starts here.")
